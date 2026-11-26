@@ -1,8 +1,8 @@
 <p align="center"><img src="https://raw.githubusercontent.com/Azmo-Shin/Public_Portfolio/main/assets/banner.svg" alt="신홍조 · Data Scientist" width="100%"></p>
 
 <p align="center">
-<b>수집 → 데이터마트 → 모델링 → 검증 → BI 배포 → 월간 배치</b>까지 혼자 구축해 운영하는 데이터 사이언티스트입니다.<br>
-공공기관 분석 PL 4년을 거쳐 지금은 외식 프랜차이즈 본사(2025~)에서 분석을 맡고 있습니다. 결론의 신뢰도를 검정으로 관리하고, 한계까지 그대로 보고하는 분석을 지향합니다.
+<b>수집 → 데이터마트 → 모델링 → 검증 → BI 배포 → 월간 배치</b>까지 직접 구축해, 현업 4개 팀이 매달 쓰는 분석을 운영하는 데이터 사이언티스트입니다.<br>
+공공기관 분석 PL 4년을 거쳐 지금은 외식 프랜차이즈 본사(2025~)에서 분석을 맡고 있습니다. 검정으로 결론의 신뢰도를 관리하고, 그 결과로 현업의 결정을 바꾸는 분석을 합니다.
 </p>
 
 <p align="center"><a href="https://shin-ds-demo.streamlit.app/"><b>▶ 방법론 데모 열기</b></a> — 슬라이더로 직접 바꿔 보는 BH-FDR · 요일 조건부 이상탐지 · 서울 생활인구 핫스팟</p>
@@ -76,7 +76,7 @@
 </tr>
 <tr>
 <td width="100" align="center">2024</td>
-<td><b>체육 인센티브 제도 수요·효과성 분석</b> — 제안서 작성·수주부터 분석·컨설팅 보고까지 단독</td>
+<td><b>체육 인센티브 제도 수요·효과성 분석</b> — 제안서 작성·수주부터 분석·컨설팅 보고까지 PL로 수행</td>
 <td width="150">산출물 비공개</td>
 </tr>
 <tr>
@@ -92,12 +92,12 @@
 </tr>
 <tr>
 <td width="100" align="center">2026</td>
-<td><b>AI_TOP_100 예선 · 카카오톡 CS 에이전트</b> — 액션 API 프록시 · 인터뷰 자동화 (예선 탈락)</td>
+<td><b>AI_TOP_100 예선 · 카카오톡 CS 에이전트</b> — 액션 API 프록시 · 인터뷰 자동화 · 운영 한도 회고</td>
 <td width="150"><a href="https://github.com/Azmo-Shin/Public_Portfolio/blob/main/writing/03_aitop100_postmortem.md">회고 글</a></td>
 </tr>
 <tr>
 <td width="100" align="center">2026</td>
-<td><b>웨딩메이트 · Genspark 해커톤 2위</b> — 결혼 준비 올인원 웹앱, 당일 단독 제작</td>
+<td><b>웨딩메이트 · Genspark 해커톤 2위</b> — 결혼 준비 올인원 웹앱, 당일 제작</td>
 <td width="150"><a href="https://lhcxrinu.gensparkspace.com/">데모</a></td>
 </tr>
 <tr>
@@ -122,7 +122,7 @@
 <table>
 <tr>
 <td width="100" align="center"><b>수상</b></td>
-<td><b>Genspark Hackathon 2026 2위</b> (2026-10) — 결혼 준비의 일정·로드맵·예산·후기를 한곳에 모은 웹앱 「웨딩메이트」를 AI 코드 샌드박스로 당일 단독 제작 · <a href="https://lhcxrinu.gensparkspace.com/">데모</a><br>통계소프트웨어 학술경진대회 입상 (2018, 안양대학교)</td>
+<td><b>Genspark Hackathon 2026 2위</b> (2026-10) — 결혼 준비의 일정·로드맵·예산·후기를 한곳에 모은 웹앱 「웨딩메이트」를 AI 코드 샌드박스로 당일 제작 · <a href="https://lhcxrinu.gensparkspace.com/">데모</a><br>통계소프트웨어 학술경진대회 입상 (2018, 안양대학교)</td>
 </tr>
 <tr>
 <td width="100" align="center"><b>학력</b></td>
@@ -134,11 +134,11 @@
 </tr>
 <tr>
 <td width="100" align="center"><b>활동</b></td>
-<td><b>AI_TOP_100 2026 예선 참가</b> (2026-10) — 카카오톡 봇 고객상담 에이전트를 하루 만에 단독 구축(액션 API 프록시 · 인터뷰 자동화 · 모의 심사기). 심사 중 LLM 한도 소진으로 탈락 → <a href="https://github.com/Azmo-Shin/Public_Portfolio/blob/main/writing/03_aitop100_postmortem.md">원인 분석 회고</a><br>한국지능정보사회진흥원(NIA) 공공빅데이터 분석 인턴 · 교육 수료 (2020)</td>
+<td><b>AI_TOP_100 2026 예선 참가</b> (2026-10) — 카카오톡 봇 고객상담 에이전트를 하루 만에 설계·구축(액션 API 프록시 · 인터뷰 자동화 · 모의 심사기). 심사 중 LLM 한도 소진을 겪고 운영 한도 설계까지 <a href="https://github.com/Azmo-Shin/Public_Portfolio/blob/main/writing/03_aitop100_postmortem.md">회고 글</a>로 정리<br>한국지능정보사회진흥원(NIA) 공공빅데이터 분석 인턴 · 교육 수료 (2020)</td>
 </tr>
 <tr>
-<td width="100" align="center"><b>요즘</b></td>
-<td>로컬 LLM(Ollama)과 Claude Code 멀티에이전트를 분석·심사 업무에 붙이는 중 — 모델 비교 평가(<a href="https://github.com/Azmo-Shin/Public_Portfolio/tree/main/09_local_llm_eval_sentiment_diag">09</a>), 3단계 AI 심사(<a href="https://github.com/Azmo-Shin/Public_Portfolio/tree/main/10_ai_judging_multiagent_site">10</a>)<br>개인적으로는 메신저 한마디로 조사 → 대본 → 내 목소리 → 설명 영상까지 만드는 멀티봇을 운영(<a href="https://github.com/Azmo-Shin/Public_Portfolio/tree/main/08_personal_agent_video_pipeline">08</a>)하고, 회의 녹음은 직접 만든 <a href="https://github.com/Azmo-Shin/meeting-minutes-cli">오프라인 회의록 CLI</a>로 정리</td>
+<td width="100" align="center"><b>지금 키우는 것</b></td>
+<td>빅데이터 석사과정(야간)을 병행하며, 로컬 LLM(Ollama)과 Claude Code 멀티에이전트를 분석·심사 업무에 붙이는 중 — 모델 비교 평가(<a href="https://github.com/Azmo-Shin/Public_Portfolio/tree/main/09_local_llm_eval_sentiment_diag">09</a>), 3단계 AI 심사(<a href="https://github.com/Azmo-Shin/Public_Portfolio/tree/main/10_ai_judging_multiagent_site">10</a>)<br>개인적으로는 메신저 한마디로 조사 → 대본 → 내 목소리 → 설명 영상까지 만드는 멀티봇을 운영(<a href="https://github.com/Azmo-Shin/Public_Portfolio/tree/main/08_personal_agent_video_pipeline">08</a>)하고, 회의 녹음은 직접 만든 <a href="https://github.com/Azmo-Shin/meeting-minutes-cli">오프라인 회의록 CLI</a>로 정리</td>
 </tr>
 </table>
 
