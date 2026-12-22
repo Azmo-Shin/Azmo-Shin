@@ -26,7 +26,7 @@
 </tr>
 </table>
 
-<p align="center"><a href="https://github.com/Azmo-Shin/Public_Portfolio"><b>전체 11개 사례 + 실행 예제 · 글 보기 →</b></a></p>
+<p align="center"><a href="https://github.com/Azmo-Shin/Public_Portfolio"><b>전체 13개 사례 + 실행 예제 · 글 보기 →</b></a></p>
 
 ## 경력 프로젝트 ↔ 방법론 정리
 
@@ -40,6 +40,16 @@
 </tr>
 <tr>
 <td colspan="3"><b>외식 프랜차이즈 본사 · 데이터 분석 (2025–2026)</b></td>
+</tr>
+<tr>
+<td width="100" align="center">2026</td>
+<td><b>점포×주 발주·매출 예측 앙상블</b> — 점포 모델 + 전사 모델 + 행사 배수 · 판정 기준 사전 고정</td>
+<td width="150"><a href="https://github.com/Azmo-Shin/Public_Portfolio/tree/main/12_weekly_demand_forecast_ensemble">12</a></td>
+</tr>
+<tr>
+<td width="100" align="center">2026</td>
+<td><b>Slack 소식 데스크 자동화</b> — 뉴스 수집·판정·선정·영상 생성, 평일 무인 운영</td>
+<td width="150"><a href="https://github.com/Azmo-Shin/Public_Portfolio/tree/main/13_news_desk_agent_video_pipeline">13</a></td>
 </tr>
 <tr>
 <td width="100" align="center">2026</td>
@@ -138,7 +148,7 @@
 </tr>
 <tr>
 <td width="100" align="center"><b>지금 키우는 것</b></td>
-<td>빅데이터 석사과정(야간)을 병행하며, 로컬 LLM(Ollama)과 Claude Code 멀티에이전트를 분석·심사 업무에 붙이는 중 — 모델 비교 평가(<a href="https://github.com/Azmo-Shin/Public_Portfolio/tree/main/09_local_llm_eval_sentiment_diag">09</a>), 3단계 AI 심사(<a href="https://github.com/Azmo-Shin/Public_Portfolio/tree/main/10_ai_judging_multiagent_site">10</a>)<br>개인적으로는 메신저 한마디로 조사 → 대본 → 내 목소리 → 설명 영상까지 만드는 멀티봇을 운영(<a href="https://github.com/Azmo-Shin/Public_Portfolio/tree/main/08_personal_agent_video_pipeline">08</a>)하고, 회의 녹음은 직접 만든 <a href="https://github.com/Azmo-Shin/meeting-minutes-cli">오프라인 회의록 CLI</a>로 정리</td>
+<td>빅데이터 석사과정(야간)을 병행하며, 로컬 LLM(Ollama)과 Claude Code 멀티에이전트를 분석·심사 업무에 붙이는 중 — 모델 비교 평가(<a href="https://github.com/Azmo-Shin/Public_Portfolio/tree/main/09_local_llm_eval_sentiment_diag">09</a>), 3단계 AI 심사(<a href="https://github.com/Azmo-Shin/Public_Portfolio/tree/main/10_ai_judging_multiagent_site">10</a>), 사내 Slack 소식 데스크(<a href="https://github.com/Azmo-Shin/Public_Portfolio/tree/main/13_news_desk_agent_video_pipeline">13</a>)<br>개인적으로는 메신저 한마디로 조사 → 대본 → 내 목소리 → 설명 영상까지 만드는 멀티봇을 운영(<a href="https://github.com/Azmo-Shin/Public_Portfolio/tree/main/08_personal_agent_video_pipeline">08</a>)하고, 회의 녹음은 직접 만든 <a href="https://github.com/Azmo-Shin/meeting-minutes-cli">오프라인 회의록 CLI</a>로 정리</td>
 </tr>
 </table>
 
