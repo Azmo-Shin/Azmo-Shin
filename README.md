@@ -13,6 +13,10 @@
 
 <table>
 <tr>
+<td width="50%"><a href="https://github.com/Azmo-Shin/Public_Portfolio/tree/main/12_weekly_demand_forecast_ensemble"><img src="https://raw.githubusercontent.com/Azmo-Shin/Public_Portfolio/main/assets/card_12.svg" width="100%" alt="12 발주·매출 주간 예측 앙상블"></a></td>
+<td width="50%"><a href="https://github.com/Azmo-Shin/Public_Portfolio/tree/main/13_news_desk_agent_video_pipeline"><img src="https://raw.githubusercontent.com/Azmo-Shin/Public_Portfolio/main/assets/card_13.svg" width="100%" alt="13 Slack 소식 데스크 자동화"></a></td>
+</tr>
+<tr>
 <td width="50%"><a href="https://github.com/Azmo-Shin/Public_Portfolio/tree/main/01_sales_forecasting"><img src="https://raw.githubusercontent.com/Azmo-Shin/Public_Portfolio/main/assets/card_01.svg" width="100%" alt="01 시계열 매출 예측"></a></td>
 <td width="50%"><a href="https://github.com/Azmo-Shin/Public_Portfolio/tree/main/02_spatial_esda"><img src="https://raw.githubusercontent.com/Azmo-Shin/Public_Portfolio/main/assets/card_02.svg" width="100%" alt="02 공간통계 ESDA"></a></td>
 </tr>
